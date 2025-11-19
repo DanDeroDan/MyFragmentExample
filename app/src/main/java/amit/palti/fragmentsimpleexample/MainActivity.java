@@ -11,7 +11,7 @@ import android.view.View;
 import android.widget.Button;
 
 public class MainActivity extends AppCompatActivity {
-    Button firstFragment, secondFragment;
+    Button firstFragment, secondFragment, thirdFragment;
 
 
     @Override
@@ -21,6 +21,8 @@ public class MainActivity extends AppCompatActivity {
 
         firstFragment = findViewById(R.id.firstFragment);
         secondFragment = findViewById(R.id.secondFragment);
+        thirdFragment = findViewById(R.id.thirdFragment);
+
 
         firstFragment.setOnClickListener(new View.OnClickListener() {
             @Override
@@ -36,9 +38,21 @@ public class MainActivity extends AppCompatActivity {
                 //
                 loadFragment(new SecondFragment());
             }
+
+        });
+
+        thirdFragment.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                //
+                loadFragment(new ThirdFragment());
+            }
+
         });
 
     }
+
+
 
     private void loadFragment(Fragment fragment) {
 // create a FragmentManager

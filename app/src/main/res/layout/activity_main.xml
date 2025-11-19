@@ -37,5 +37,15 @@
         android:textColor="@color/white"
         android:textSize="20sp" />
 
+    <Button
+        android:id="@+id/thirdFragment"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:background="@color/button_background_color"
+        android:text="Third Fragment"
+        android:textColor="@color/white"
+        android:textSize="20sp" />
+
 
 </LinearLayout>
